@@ -1,0 +1,16 @@
+C:\Users\KELLY\AppData\Local\Temporary Projects\Simple_Editor\bin\Debug\Simple_Editor.exe
+C:\Users\KELLY\AppData\Local\Temporary Projects\Simple_Editor\bin\Debug\Simple_Editor.pdb
+C:\Users\KELLY\AppData\Local\Temporary Projects\Simple_Editor\obj\x86\Debug\Simple_Editor.frmMain.resources
+C:\Users\KELLY\AppData\Local\Temporary Projects\Simple_Editor\obj\x86\Debug\Simple_Editor.Properties.Resources.resources
+C:\Users\KELLY\AppData\Local\Temporary Projects\Simple_Editor\obj\x86\Debug\Simple_Editor.csproj.GenerateResource.Cache
+C:\Users\KELLY\AppData\Local\Temporary Projects\Simple_Editor\obj\x86\Debug\Simple_Editor.exe
+C:\Users\KELLY\AppData\Local\Temporary Projects\Simple_Editor\obj\x86\Debug\Simple_Editor.pdb
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\obj\x86\Debug\Simple_Editor.exe
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\obj\x86\Debug\Simple_Editor.pdb
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\obj\x86\Debug\Simple_Editor.frmMain.resources
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\obj\x86\Debug\Simple_Editor.Properties.Resources.resources
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\obj\x86\Debug\Simple_Editor.csproj.GenerateResource.Cache
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\obj\x86\Debug\Simple_Editor.csprojResolveAssemblyReference.cache
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\bin\Debug\Simple_Editor.exe
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\bin\Debug\Simple_Editor.pdb
+C:\Users\KELLY\Desktop\Application With C#\Simple_Editor\Simple_Editor\obj\x86\Debug\Simple_Editor.frmAbout.resources
